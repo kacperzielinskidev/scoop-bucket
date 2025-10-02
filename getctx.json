@@ -1,19 +1,19 @@
 {
-    "version": "1.0.1",
+    "version": "1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kacperzielinskidev/getctx/releases/download/v1.0.1/getctx_1.0.1_windows_amd64.zip",
+            "url": "https://github.com/kacperzielinskidev/getctx/releases/download/v1.0.0/getctx_1.0.0_windows_amd64.zip",
             "bin": [
                 "getctx.exe"
             ],
-            "hash": "1bf1bb0f69a1970ef717d2f292323f81cdd7a5252918f5191e841a55cbb96fe0"
+            "hash": "0a644eccbcc8f8c5a9245dbe91885fb87eafb953d45077119820e1b307e93577"
         },
         "arm64": {
-            "url": "https://github.com/kacperzielinskidev/getctx/releases/download/v1.0.1/getctx_1.0.1_windows_arm64.zip",
+            "url": "https://github.com/kacperzielinskidev/getctx/releases/download/v1.0.0/getctx_1.0.0_windows_arm64.zip",
             "bin": [
                 "getctx.exe"
             ],
-            "hash": "bbe482cafbc3cf197fbd988f843828762e54cd18f6840b2776a8afda218174ce"
+            "hash": "d93ab02b117e0bec79d73de3342590255762569c1865eb83e35a0bb354a72563"
         }
     },
     "homepage": "https://github.com/kacperzielinskidev/getctx",

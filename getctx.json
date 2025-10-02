@@ -1,0 +1,22 @@
+{
+    "version": "1.0.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/kacperzielinskidev/getctx/releases/download/v1.0.1/getctx_1.0.1_windows_amd64.zip",
+            "bin": [
+                "getctx.exe"
+            ],
+            "hash": "1bf1bb0f69a1970ef717d2f292323f81cdd7a5252918f5191e841a55cbb96fe0"
+        },
+        "arm64": {
+            "url": "https://github.com/kacperzielinskidev/getctx/releases/download/v1.0.1/getctx_1.0.1_windows_arm64.zip",
+            "bin": [
+                "getctx.exe"
+            ],
+            "hash": "bbe482cafbc3cf197fbd988f843828762e54cd18f6840b2776a8afda218174ce"
+        }
+    },
+    "homepage": "https://github.com/kacperzielinskidev/getctx",
+    "license": "MIT",
+    "description": "A CLI tool to consolidate source code into a single context file."
+}
